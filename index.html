@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Makweng Entertainment Hub | Tavern, Shisa Nyama & Live Music</title>
+  <meta name="description" content="Makweng Entertainment Hub — Premier South African tavern, authentic shisa nyama grill, ice-cold drinks, and weekend live DJ sessions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="#top" class="brand" id="brand-logo">
+        <span class="brand-mark">M</span>
+        <span class="brand-text">Makweng <span class="brand-sub">Entertainment Hub</span></span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#visit">Visit Us</a></li>
+        <li><button class="btn btn-primary btn-sm" id="open-booking-nav">Book a Table</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-media">
+        <img src="assets/hero-tavern.jpg" alt="Makweng Entertainment Hub interior with warm amber lighting and wooden bar">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content container">
+        <p class="eyebrow">Tavern &bull; Shisa Nyama &bull; Live Music</p>
+        <h1 id="hero-heading">Where Good Company Meets Great Rhythm</h1>
+        <p class="hero-lead">
+          Ice-cold draughts, flame-grilled shisa nyama, and unforgettable weekend DJ sets in the heart of the community.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary" id="hero-menu-btn">Explore the Menu</a>
+          <button class="btn btn-outline" id="open-booking-hero">Reserve a VIP Table</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">The Makweng Standard</p>
+          <h2 id="experience-heading">Crafted for Unforgettable Nights</h2>
+          <p class="section-desc">Whether you are stopping by for an after-work drink or celebrating the weekend with friends, every detail is built around warmth, flavour, and sound.</p>
+        </div>
+        <div class="experience-grid">
+          <article class="feature-card">
+            <div class="feature-num">01</div>
+            <h3>Ice-Cold Drinks &amp; Bottles</h3>
+            <p>From crisp local lagers and ciders to premium spirits, cognacs, and signature house cocktails served at the perfect chill.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-num">02</div>
+            <h3>Authentic Shisa Nyama</h3>
+            <p>Flame-grilled T-bone steaks, traditional boerewors, tender lamb chops, pap, and house-made chakalaka fresh off the coals.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-num">03</div>
+            <h3>Live DJs &amp; Weekend Vibes</h3>
+            <p>Resident and guest DJs spinning Amapiano, Deep House, and Afro-Soul on a tuned sound system every Friday through Sunday.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section section-alt" id="menu" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="menu-layout">
+          <div class="menu-visual">
+            <img src="assets/shisa-nyama.jpg" alt="Makweng Entertainment Hub signature Shisa Nyama platter with T-bone steak, boerewors, pap and chakalaka">
+            <div class="menu-visual-caption">
+              <strong>House Special:</strong> The Makweng Braai Platter for Two
+            </div>
+          </div>
+          <div class="menu-content">
+            <p class="eyebrow">Food &amp; Drinks</p>
+            <h2 id="menu-heading">The Tavern Menu</h2>
+            <div class="menu-tabs" role="tablist" aria-label="Menu Categories">
+              <button class="tab-btn active" role="tab" aria-selected="true" data-category="grill" id="tab-grill">Shisa Nyama &amp; Grill</button>
+              <button class="tab-btn" role="tab" aria-selected="false" data-category="drinks" id="tab-drinks">Drinks &amp; Bottles</button>
+              <button class="tab-btn" role="tab" aria-selected="false" data-category="cocktails" id="tab-cocktails">Cocktails &amp; Mixers</button>
+            </div>
+            <div class="menu-list" id="menu-list" aria-live="polite">
+              <!-- Populated by script.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="section" id="events" aria-labelledby="events-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Weekly Lineup</p>
+          <h2 id="events-heading">What&rsquo;s On at Makweng</h2>
+        </div>
+        <div class="events-grid">
+          <article class="event-card">
+            <span class="event-day">Fridays &bull; 18:00 &ndash; Late</span>
+            <h3>After-Work Deep House</h3>
+            <p>Unwind from the week with smooth deep house sets, 2-for-1 house cocktails until 20:00, and hot braai platters.</p>
+          </article>
+          <article class="event-card">
+            <span class="event-day">Saturdays &bull; 14:00 &ndash; Late</span>
+            <h3>Amapiano &amp; Shisa Nyama</h3>
+            <p>Our flagship weekend experience. Guest DJs, VIP bottle service, and the grill running all afternoon and night.</p>
+          </article>
+          <article class="event-card">
+            <span class="event-day">Sundays &bull; 13:00 &ndash; 22:00</span>
+            <h3>Sunday Soul Sessions</h3>
+            <p>Laid-back Afro-Soul and classic R&amp;B, family-style meat platters, and relaxed conversation on the patio.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit & Contact Section -->
+    <section class="section section-alt" id="visit" aria-labelledby="visit-heading">
+      <div class="container visit-grid">
+        <div class="visit-info">
+          <p class="eyebrow">Plan Your Night</p>
+          <h2 id="visit-heading">Visit Makweng Entertainment Hub</h2>
+          <p>Join us for great music, cold drinks, and warm hospitality. Walk-ins are always welcome, or reserve a VIP booth for birthdays and group celebrations.</p>
+          <dl class="info-list">
+            <div>
+              <dt>Opening Hours</dt>
+              <dd>Tue &ndash; Thu: 14:00 &ndash; 23:00<br>Fri &ndash; Sun: 12:00 &ndash; 02:00</dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>Makweng, South Africa <em>(Update with exact street address)</em></dd>
+            </div>
+            <div>
+              <dt>Bookings &amp; VIP</dt>
+              <dd>+27 (0) 00 000 0000 &bull; bookings@makwenghub.co.za</dd>
+            </div>
+          </dl>
+          <div class="visit-actions">
+            <button class="btn btn-primary" id="open-booking-visit">Reserve a Table</button>
+            <a href="https://www.facebook.com/share/1HgFsyvpPs/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" id="facebook-link">Follow on Facebook</a>
+          </div>
+        </div>
+        <div class="vip-box">
+          <h3>VIP &amp; Group Celebrations</h3>
+          <p>Celebrating a birthday, graduation, or team night out? Book a dedicated booth with priority bottle service and custom platter packages.</p>
+          <ul class="vip-perks">
+            <li>Dedicated host &amp; table service</li>
+            <li>Custom Shisa Nyama &amp; bottle packages</li>
+            <li>Prime view of the DJ booth</li>
+          </ul>
+          <button class="btn btn-primary btn-full" id="open-booking-vip">Request VIP Package</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Makweng Entertainment Hub. All rights reserved.</p>
+      <p class="footer-note">Drink Responsibly. Not for sale to persons under 18.</p>
+    </div>
+  </footer>
+
+  <!-- Booking Modal -->
+  <div class="modal-backdrop" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <button class="modal-close" id="close-booking-modal" aria-label="Close booking modal">&times;</button>
+      <h2 id="modal-title">Reserve a Table</h2>
+      <p class="modal-subtitle">Lock in your spot at Makweng Entertainment Hub.</p>
+      <form id="booking-form">
+        <div class="form-group">
+          <label for="guest-name">Full Name</label>
+          <input type="text" id="guest-name" name="name" required placeholder="e.g. Thabo Mokoena">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="guest-phone">Phone / WhatsApp</label>
+            <input type="tel" id="guest-phone" name="phone" required placeholder="071 234 5678">
+          </div>
+          <div class="form-group">
+            <label for="guest-count">Guests</label>
+            <select id="guest-count" name="guests">
+              <option value="2">2 Guests</option>
+              <option value="4" selected>4 Guests</option>
+              <option value="6">6 Guests</option>
+              <option value="8+">8+ (VIP Booth)</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="booking-date">Date</label>
+            <input type="date" id="booking-date" name="date" required>
+          </div>
+          <div class="form-group">
+            <label for="booking-time">Time</label>
+            <input type="time" id="booking-time" name="time" value="19:00" required>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" id="submit-booking">Confirm Reservation</button>
+      </form>
+      <div class="booking-success" id="booking-success" hidden>
+        <h3>Reservation Requested!</h3>
+        <p id="booking-summary"></p>
+        <button class="btn btn-outline btn-full" id="done-booking">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
